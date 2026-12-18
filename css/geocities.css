@@ -168,6 +168,27 @@ a:hover {
   border: 2px inset #404040;
 }
 
+/* Vertically center the nav buttons in the bar (desktop) */
+@media (min-width: 768px) {
+  .navbar-default .navbar-collapse {
+    display: flex !important;
+    justify-content: flex-end;
+    align-items: center;
+    height: 50px !important;
+  }
+
+  .navbar-default .navbar-nav {
+    float: none;
+    margin: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-default .nav li a {
+    margin: 0 4px;
+  }
+}
+
 /* Mobile nav toggle */
 .navbar-default .navbar-toggle {
   background: #c0c0c0 !important;
